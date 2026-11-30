@@ -1,0 +1,14 @@
+---
+slug: 'dia-18'
+title: 'Café Día 18'
+traceability: 'https://res.cloudinary.com/dr5knskbb/image/upload/v1796045971/18-trazabilidad-cafe-borbon-rayado_kdj7hg.webp'
+contact: 'https://wa.me/573172782299'
+
+---
+
+import CTAContact from "@components/CTA-contact.astro"
+
+<img src={frontmatter.traceability} alt="Trazabilidad café" class="full-screen-img" loading="eager" fetchpriority="high" /> 
+
+
+<CTAContact url={frontmatter.contact}/>

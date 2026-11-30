@@ -1,0 +1,14 @@
+---
+slug: 'dia-20'
+title: 'Café Día 20'
+traceability: 'https://res.cloudinary.com/dr5knskbb/image/upload/v1796045974/20-trazabilidad-cafe-java_bvh8gz.webp'
+contact: 'https://wa.me/573172782299'
+
+---
+
+import CTAContact from "@components/CTA-contact.astro"
+
+<img src={frontmatter.traceability} alt="Trazabilidad café" class="full-screen-img" loading="eager" fetchpriority="high" /> 
+
+
+<CTAContact url={frontmatter.contact}/>

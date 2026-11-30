@@ -1,0 +1,19 @@
+---
+slug: 'dia-01'
+title: 'Café Día 1'
+traceability: 'https://res.cloudinary.com/dr5knskbb/image/upload/v1796045955/01-trazabilidad-cafe-castillo_aohdpp.webp'
+contact: 'https://wa.me/573172782299'
+---
+
+import CTAContact from "@components/CTA-contact.astro"
+
+<img src={frontmatter.traceability} alt="Trazabilidad café" class="full-screen-img" loading="eager" fetchpriority="high" /> 
+
+<img src="https://res.cloudinary.com/dr5knskbb/image/upload/v1794931556/productor-armando_x9tpdz.webp" alt="Productor" class="full-screen-img" loading="eager" fetchpriority="high" />
+<img src="https://res.cloudinary.com/dr5knskbb/image/upload/v1794931816/castillo-fermento_f0lqbv.webp" alt="Fermentación" class="full-screen-img" loading="eager" fetchpriority="high" />
+<img src="https://res.cloudinary.com/dr5knskbb/image/upload/v1794931819/castillo-secadero_g261nh.webp" alt="Secadero" class="full-screen-img" loading="eager" fetchpriority="high" /> 
+<img src="https://res.cloudinary.com/dr5knskbb/image/upload/v1794931975/armando_isaac_juxhiv.webp
+" alt="Finca y cultivo" class="full-screen-img" loading="eager" fetchpriority="high" /> 
+
+
+<CTAContact url={frontmatter.contact}/>

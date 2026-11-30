@@ -1,0 +1,15 @@
+---
+const {url} = Astro.props;
+
+import SVGWhatsapp from "@assets/whatsapp.svg";
+---
+
+<a href={url} class="p-2 bg-green-500 text-white hover:bg-green-600 rounded-full fixed bottom-6 right-4"> 
+    <SVGWhatsapp class="w-8 h-8 inline-block" />
+</a>
+
+<a href={url} class="bg-green-500 text-white px-4 py-2 w-fit rounded no-underline! text-center font-bold mx-auto block my-8!"> 
+    CONTACTO
+</a>
+
+<div class="h-8"></div>

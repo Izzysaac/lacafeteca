@@ -1,0 +1,14 @@
+---
+slug: 'dia-23'
+title: 'Café Día 23'
+traceability: 'https://res.cloudinary.com/dr5knskbb/image/upload/v1796045975/23-trazabilidad-cafe-chiroso_b3viqf.webp'
+contact: 'https://wa.me/573133986680'
+
+---
+
+import CTAContact from "@components/CTA-contact.astro"
+
+<img src={frontmatter.traceability} alt="Trazabilidad café" class="full-screen-img" loading="eager" fetchpriority="high" /> 
+
+
+<CTAContact url={frontmatter.contact}/>

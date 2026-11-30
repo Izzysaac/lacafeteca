@@ -1,0 +1,14 @@
+---
+slug: 'dia-24'
+title: 'Café Día 24'
+traceability: 'https://res.cloudinary.com/dr5knskbb/image/upload/v1796045975/24-trazabilidad-cafe-borbon-rojo_fdpvgc.webp'
+contact: 'https://wa.me/573144522945'
+
+---
+
+import CTAContact from "@components/CTA-contact.astro"
+
+<img src={frontmatter.traceability} alt="Trazabilidad café" class="full-screen-img" loading="eager" fetchpriority="high" /> 
+
+
+<CTAContact url={frontmatter.contact}/>

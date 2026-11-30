@@ -1,0 +1,14 @@
+---
+slug: 'dia-22'
+title: 'Café Día 22'
+traceability: 'https://res.cloudinary.com/dr5knskbb/image/upload/v1796045974/22-trazabilidad-cafe-ombligon-amarillo_ewpjuw.webp'
+contact: 'https://wa.me/573144639303'
+
+---
+
+import CTAContact from "@components/CTA-contact.astro"
+
+<img src={frontmatter.traceability} alt="Trazabilidad café" class="full-screen-img" loading="eager" fetchpriority="high" /> 
+
+
+<CTAContact url={frontmatter.contact}/>

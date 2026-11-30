@@ -56,6 +56,8 @@ const ca26 = defineCollection({
     schema: z.object({
         slug: z.string(),
         title: z.string(),
+        traceability: z.string(),
+        contact: z.string().optional(),
     }),
 });
 

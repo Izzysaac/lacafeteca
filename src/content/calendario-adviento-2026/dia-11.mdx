@@ -1,0 +1,16 @@
+---
+slug: 'dia-11'
+title: 'Café Día 11'
+traceability: 'https://res.cloudinary.com/dr5knskbb/image/upload/v1796045970/11-trazabilidad-cafe-blend-ombligon_ulfucl.webp'
+contact: 'https://wa.me/573012713587'
+---
+
+import CTAContact from "@components/CTA-contact.astro"
+
+<img src={frontmatter.traceability} alt="Trazabilidad café" class="full-screen-img" loading="eager" fetchpriority="high" /> 
+<img src="https://res.cloudinary.com/dr5knskbb/image/upload/v1794933179/brupal-coffee-quality_qqhljp.webp" alt="Productor" class="full-screen-img" loading="eager" fetchpriority="high" />
+<img src="https://res.cloudinary.com/dr5knskbb/image/upload/v1794933174/cerezas-ombligon_or8oty.webp" alt="Cerezas" class="full-screen-img" loading="eager" fetchpriority="high" />
+<img src="https://res.cloudinary.com/dr5knskbb/image/upload/v1794933176/tolva-ombligon_z8vqoq.webp" alt="Tolva" class="full-screen-img" loading="eager" fetchpriority="high" /> 
+<img src="https://res.cloudinary.com/dr5knskbb/image/upload/v1794934149/ficha-laboratorio_eqmk4m.webp" alt="Ficha laboratorio" class="full-screen-img" loading="eager" fetchpriority="high" /> 
+
+<CTAContact url={frontmatter.contact}/>
